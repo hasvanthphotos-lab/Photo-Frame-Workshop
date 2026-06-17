@@ -1,0 +1,1609 @@
+``html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Hasvanth Photo Studio | Creative Photo Frame Making Workshop</title>
+  <meta
+    name="description"
+    content="Join Hasvanth Photo Studio's Creative Photo Frame Making Workshop. Learn handmade photo frame crafting, decoration techniques, and creative design in a fun, interactive craft workshop."
+  />
+  <meta
+    name="keywords"
+    content="Photo Frame Workshop, Craft Workshop, Handmade Photo Frames, Creative Art Workshop, Hasvanth Photo Studio"
+  />
+  <meta name="author" content="Hasvanth Photo Studio" />
+  <meta property="og:title" content="Hasvanth Photo Studio | Creative Photo Frame Making Workshop" />
+  <meta
+    property="og:description"
+    content="Learn, create, and preserve memories with handmade photo frames in this fun and interactive workshop by Hasvanth Photo Studio."
+  />
+  <meta property="og:type" content="website" />
+  <meta name="theme-color" content="#ff8a00" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap"
+    rel="stylesheet"
+  />
+
+  <style>
+    :root {
+      --primary: #ff8a00;
+      --primary-dark: #e56f00;
+      --secondary: #ffd54f;
+      --accent: #1e88e5;
+      --accent-dark: #1565c0;
+      --bg: #fffaf4;
+      --surface: #ffffff;
+      --surface-soft: #fff3dd;
+      --text: #1f2937;
+      --muted: #6b7280;
+      --border: rgba(31, 41, 55, 0.1);
+      --shadow: 0 12px 30px rgba(0, 0, 0, 0.08);
+      --shadow-lg: 0 20px 50px rgba(30, 136, 229, 0.15);
+      --radius: 20px;
+      --radius-sm: 14px;
+      --max-width: 1200px;
+      --transition: all 0.3s ease;
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: "Poppins", sans-serif;
+      background:
+        radial-gradient(circle at top left, rgba(255, 213, 79, 0.25), transparent 28%),
+        radial-gradient(circle at bottom right, rgba(30, 136, 229, 0.14), transparent 30%),
+        var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+      overflow-x: hidden;
+    }
+
+    img {
+      max-width: 100%;
+      display: block;
+    }
+
+    a {
+      text-decoration: none;
+      color: inherit;
+    }
+
+    button,
+    input,
+    select {
+      font: inherit;
+    }
+
+    .container {
+      width: min(92%, var(--max-width));
+      margin: 0 auto;
+    }
+
+    .section {
+      padding: 72px 0;
+    }
+
+    .section-title {
+      text-align: center;
+      max-width: 760px;
+      margin: 0 auto 48px;
+    }
+
+    .section-title span {
+      display: inline-block;
+      padding: 8px 14px;
+      border-radius: 999px;
+      background: rgba(255, 138, 0, 0.12);
+      color: var(--primary-dark);
+      font-size: 0.9rem;
+      font-weight: 600;
+      margin-bottom: 14px;
+    }
+
+    .section-title h2 {
+      font-size: clamp(1.9rem, 4vw, 3rem);
+      line-height: 1.15;
+      margin-bottom: 14px;
+    }
+
+    .section-title p {
+      color: var(--muted);
+      font-size: 1rem;
+    }
+
+    .btn-group {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 14px;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 14px 22px;
+      border-radius: 999px;
+      border: none;
+      cursor: pointer;
+      transition: var(--transition);
+      font-weight: 600;
+      min-height: 50px;
+    }
+
+    .btn-primary {
+      background: linear-gradient(135deg, var(--primary), #ffb300);
+      color: #fff;
+      box-shadow: 0 10px 24px rgba(255, 138, 0, 0.28);
+    }
+
+    .btn-primary:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 16px 28px rgba(255, 138, 0, 0.35);
+    }
+
+    .btn-secondary {
+      background: #fff;
+      color: var(--accent-dark);
+      border: 1px solid rgba(30, 136, 229, 0.18);
+      box-shadow: 0 10px 24px rgba(30, 136, 229, 0.08);
+    }
+
+    .btn-secondary:hover {
+      transform: translateY(-2px);
+      background: #f7fbff;
+    }
+
+    .btn-outline {
+      background: transparent;
+      color: var(--text);
+      border: 1px solid rgba(31, 41, 55, 0.14);
+    }
+
+    .btn-outline:hover {
+      background: #fff;
+      transform: translateY(-2px);
+    }
+
+    .header {
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+      backdrop-filter: blur(14px);
+      background: rgba(255, 250, 244, 0.82);
+      border-bottom: 1px solid rgba(255, 138, 0, 0.08);
+    }
+
+    .navbar {
+      min-height: 74px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+    }
+
+    .brand {
+      display: flex;
+      flex-direction: column;
+    }
+
+    .brand strong {
+      font-size: 1.1rem;
+      color: var(--text);
+    }
+
+    .brand small {
+      color: var(--muted);
+      font-size: 0.82rem;
+    }
+
+    .nav-links {
+      display: none;
+      gap: 22px;
+      align-items: center;
+      list-style: none;
+    }
+
+    .nav-links a {
+      color: var(--text);
+      font-weight: 500;
+      position: relative;
+    }
+
+    .nav-links a::after {
+      content: "";
+      position: absolute;
+      left: 0;
+      bottom: -6px;
+      width: 0;
+      height: 2px;
+      background: var(--primary);
+      transition: var(--transition);
+    }
+
+    .nav-links a:hover::after {
+      width: 100%;
+    }
+
+    .nav-toggle {
+      width: 46px;
+      height: 46px;
+      border-radius: 12px;
+      border: 1px solid var(--border);
+      background: #fff;
+      display: grid;
+      place-items: center;
+      cursor: pointer;
+    }
+
+    .nav-toggle span,
+    .nav-toggle span::before,
+    .nav-toggle span::after {
+      display: block;
+      width: 20px;
+      height: 2px;
+      background: var(--text);
+      border-radius: 999px;
+      position: relative;
+      transition: var(--transition);
+      content: "";
+    }
+
+    .nav-toggle span::before {
+      position: absolute;
+      top: -6px;
+      left: 0;
+    }
+
+    .nav-toggle span::after {
+      position: absolute;
+      top: 6px;
+      left: 0;
+    }
+
+    .mobile-menu {
+      display: none;
+      padding-bottom: 18px;
+    }
+
+    .mobile-menu.open {
+      display: block;
+    }
+
+    .mobile-menu ul {
+      list-style: none;
+      display: grid;
+      gap: 10px;
+    }
+
+    .mobile-menu a {
+      display: block;
+      padding: 12px 14px;
+      background: #fff;
+      border-radius: 12px;
+      border: 1px solid var(--border);
+      font-weight: 500;
+    }
+
+    .hero {
+      position: relative;
+      padding: 56px 0 72px;
+      overflow: hidden;
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 36px;
+      align-items: center;
+    }
+
+    .hero-copy .tag {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: rgba(255, 138, 0, 0.12);
+      color: var(--primary-dark);
+      border: 1px solid rgba(255, 138, 0, 0.16);
+      border-radius: 999px;
+      padding: 10px 16px;
+      font-weight: 600;
+      margin-bottom: 18px;
+    }
+
+    .hero h1 {
+      font-size: clamp(2.3rem, 6vw, 4.6rem);
+      line-height: 1.06;
+      margin-bottom: 16px;
+    }
+
+    .hero h1 span {
+      color: var(--primary);
+    }
+
+    .hero p {
+      color: var(--muted);
+      font-size: 1.05rem;
+      max-width: 650px;
+      margin-bottom: 28px;
+    }
+
+    .hero-features {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 14px;
+      margin: 28px 0;
+    }
+
+    .feature-pill {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      background: rgba(255, 255, 255, 0.8);
+      border: 1px solid rgba(255, 138, 0, 0.1);
+      border-radius: 16px;
+      padding: 14px 16px;
+      box-shadow: var(--shadow);
+    }
+
+    .feature-pill i {
+      width: 42px;
+      height: 42px;
+      border-radius: 50%;
+      display: grid;
+      place-items: center;
+      background: linear-gradient(135deg, var(--secondary), #ffe082);
+      color: #7a4b00;
+      font-style: normal;
+      font-size: 1.1rem;
+    }
+
+    .hero-visual {
+      position: relative;
+    }
+
+    .hero-card {
+      position: relative;
+      border-radius: 28px;
+      overflow: hidden;
+      box-shadow: var(--shadow-lg);
+      background: #fff;
+      isolation: isolate;
+    }
+
+    .hero-card img {
+      width: 100%;
+      height: 100%;
+      min-height: 420px;
+      object-fit: cover;
+    }
+
+    .hero-badge {
+      position: absolute;
+      right: 16px;
+      bottom: 16px;
+      background: rgba(255, 255, 255, 0.92);
+      backdrop-filter: blur(12px);
+      padding: 14px 16px;
+      border-radius: 18px;
+      box-shadow: var(--shadow);
+      max-width: 220px;
+    }
+
+    .hero-badge strong {
+      display: block;
+      color: var(--accent-dark);
+      margin-bottom: 4px;
+    }
+
+    .floating-card {
+      background: #fff;
+      border-radius: 18px;
+      box-shadow: var(--shadow);
+      padding: 16px;
+      position: absolute;
+      left: -8px;
+      bottom: 20px;
+      max-width: 220px;
+      border: 1px solid rgba(255, 138, 0, 0.1);
+      animation: float 4.5s ease-in-out infinite;
+    }
+
+    .floating-card h4 {
+      color: var(--primary-dark);
+      margin-bottom: 6px;
+      font-size: 1rem;
+    }
+
+    .floating-card p {
+      margin: 0;
+      color: var(--muted);
+      font-size: 0.92rem;
+    }
+
+    @keyframes float {
+      0%, 100% {
+        transform: translateY(0);
+      }
+      50% {
+        transform: translateY(-10px);
+      }
+    }
+
+    .about-grid,
+    .benefits-grid,
+    .highlights-grid,
+    .testimonials-grid,
+    .footer-grid {
+      display: grid;
+      gap: 22px;
+    }
+
+    .about-grid {
+      grid-template-columns: 1fr;
+      align-items: center;
+    }
+
+    .about-card,
+    .highlight-card,
+    .benefit-card,
+    .testimonial-card,
+    .contact-card,
+    .gallery-card,
+    .activity-card,
+    .form-card {
+      background: var(--surface);
+      border-radius: var(--radius);
+      padding: 24px;
+      box-shadow: var(--shadow);
+      border: 1px solid rgba(255, 138, 0, 0.08);
+      transition: var(--transition);
+    }
+
+    .highlight-card:hover,
+    .benefit-card:hover,
+    .testimonial-card:hover,
+    .gallery-card:hover,
+    .activity-card:hover {
+      transform: translateY(-6px);
+    }
+
+    .about-card h3,
+    .contact-card h3 {
+      margin-bottom: 12px;
+      font-size: 1.5rem;
+    }
+
+    .about-points {
+      display: grid;
+      gap: 14px;
+      margin-top: 24px;
+    }
+
+    .about-points div {
+      display: flex;
+      gap: 14px;
+      align-items: flex-start;
+      background: var(--surface-soft);
+      border-radius: 16px;
+      padding: 16px;
+    }
+
+    .about-points i,
+    .highlight-card i,
+    .benefit-card i,
+    .activity-icon {
+      width: 48px;
+      height: 48px;
+      border-radius: 14px;
+      display: grid;
+      place-items: center;
+      font-style: normal;
+      font-size: 1.2rem;
+      flex-shrink: 0;
+    }
+
+    .about-points i {
+      background: rgba(30, 136, 229, 0.12);
+      color: var(--accent-dark);
+    }
+
+    .highlights-grid,
+    .benefits-grid,
+    .testimonials-grid {
+      grid-template-columns: 1fr;
+    }
+
+    .highlight-card i {
+      background: rgba(255, 138, 0, 0.14);
+      color: var(--primary-dark);
+      margin-bottom: 16px;
+    }
+
+    .benefit-card i {
+      background: rgba(30, 136, 229, 0.12);
+      color: var(--accent-dark);
+      margin-bottom: 16px;
+    }
+
+    .highlight-card h3,
+    .benefit-card h3,
+    .activity-card h3,
+    .testimonial-card h3 {
+      margin-bottom: 10px;
+      font-size: 1.15rem;
+    }
+
+    .highlight-card p,
+    .benefit-card p,
+    .activity-card p,
+    .testimonial-card p,
+    .contact-card p,
+    .about-card p {
+      color: var(--muted);
+    }
+
+    .activities-timeline {
+      display: grid;
+      gap: 18px;
+      position: relative;
+    }
+
+    .activity-card {
+      display: grid;
+      grid-template-columns: auto 1fr;
+      gap: 16px;
+      align-items: start;
+    }
+
+    .activity-icon {
+      background: linear-gradient(135deg, var(--primary), var(--secondary));
+      color: #fff;
+    }
+
+    .activity-meta {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      margin-bottom: 8px;
+      flex-wrap: wrap;
+    }
+
+    .activity-step {
+      display: inline-block;
+      padding: 6px 12px;
+      background: rgba(30, 136, 229, 0.12);
+      color: var(--accent-dark);
+      border-radius: 999px;
+      font-size: 0.85rem;
+      font-weight: 600;
+    }
+
+    .gallery-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 18px;
+    }
+
+    .gallery-card {
+      padding: 0;
+      overflow: hidden;
+      position: relative;
+    }
+
+    .gallery-card img {
+      width: 100%;
+      height: 260px;
+      object-fit: cover;
+      transition: transform 0.45s ease;
+    }
+
+    .gallery-card:hover img {
+      transform: scale(1.08);
+    }
+
+    .gallery-overlay {
+      position: absolute;
+      inset: auto 0 0 0;
+      padding: 18px;
+      background: linear-gradient(to top, rgba(0, 0, 0, 0.72), transparent);
+      color: #fff;
+    }
+
+    .gallery-overlay p {
+      color: rgba(255, 255, 255, 0.88);
+      font-size: 0.92rem;
+    }
+
+    .registration-wrap {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 24px;
+      align-items: stretch;
+    }
+
+    .form-card {
+      padding: 28px;
+    }
+
+    .form-card h3 {
+      margin-bottom: 10px;
+      font-size: 1.5rem;
+    }
+
+    .form-card p {
+      color: var(--muted);
+      margin-bottom: 22px;
+    }
+
+    .form-grid {
+      display: grid;
+      gap: 16px;
+    }
+
+    .field {
+      display: grid;
+      gap: 8px;
+    }
+
+    .field label {
+      font-weight: 600;
+      font-size: 0.95rem;
+    }
+
+    .field input,
+    .field select {
+      width: 100%;
+      padding: 14px 16px;
+      border-radius: 14px;
+      border: 1px solid rgba(31, 41, 55, 0.14);
+      background: #fff;
+      color: var(--text);
+      outline: none;
+      transition: var(--transition);
+    }
+
+    .field input:focus,
+    .field select:focus {
+      border-color: var(--accent);
+      box-shadow: 0 0 0 4px rgba(30, 136, 229, 0.1);
+    }
+
+    .form-note,
+    .success-message {
+      font-size: 0.95rem;
+      margin-top: 14px;
+    }
+
+    .form-note {
+      color: var(--muted);
+    }
+
+    .success-message {
+      display: none;
+      color: #0f8a44;
+      background: #eaf9ef;
+      border: 1px solid #bce8cb;
+      padding: 12px 14px;
+      border-radius: 12px;
+    }
+
+    .side-panel {
+      display: grid;
+      gap: 18px;
+    }
+
+    .contact-card .contact-list {
+      list-style: none;
+      display: grid;
+      gap: 12px;
+      margin-top: 18px;
+    }
+
+    .contact-list li {
+      display: flex;
+      gap: 12px;
+      align-items: flex-start;
+      color: var(--muted);
+    }
+
+    .contact-list strong {
+      color: var(--text);
+      display: block;
+    }
+
+    .stars {
+      color: #fbbf24;
+      margin-bottom: 12px;
+      letter-spacing: 2px;
+    }
+
+    .testimonial-card .reviewer {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      margin-top: 18px;
+    }
+
+    .reviewer-avatar {
+      width: 46px;
+      height: 46px;
+      border-radius: 50%;
+      display: grid;
+      place-items: center;
+      background: linear-gradient(135deg, var(--accent), #64b5f6);
+      color: #fff;
+      font-weight: 700;
+    }
+
+    .footer {
+      background: #1b2430;
+      color: rgba(255, 255, 255, 0.88);
+      padding: 56px 0 26px;
+      margin-top: 24px;
+    }
+
+    .footer-grid {
+      grid-template-columns: 1fr;
+      margin-bottom: 26px;
+    }
+
+    .footer h3,
+    .footer h4 {
+      color: #fff;
+      margin-bottom: 14px;
+    }
+
+    .footer p,
+    .footer a {
+      color: rgba(255, 255, 255, 0.74);
+    }
+
+    .footer-links,
+    .social-links {
+      list-style: none;
+      display: grid;
+      gap: 10px;
+    }
+
+    .social-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-top: 14px;
+    }
+
+    .social-link {
+      width: 42px;
+      height: 42px;
+      border-radius: 12px;
+      display: grid;
+      place-items: center;
+      background: rgba(255, 255, 255, 0.08);
+      transition: var(--transition);
+      font-size: 1.1rem;
+    }
+
+    .social-link:hover {
+      background: var(--primary);
+      color: #fff;
+      transform: translateY(-2px);
+    }
+
+    .footer-bottom {
+      border-top: 1px solid rgba(255, 255, 255, 0.1);
+      padding-top: 18px;
+      text-align: center;
+      color: rgba(255, 255, 255, 0.65);
+      font-size: 0.95rem;
+    }
+
+    .reveal {
+      opacity: 0;
+      transform: translateY(28px);
+      transition: opacity 0.7s ease, transform 0.7s ease;
+    }
+
+    .reveal.visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    @media (min-width: 640px) {
+      .hero-features {
+        grid-template-columns: repeat(2, 1fr);
+      }
+
+      .gallery-grid,
+      .highlights-grid,
+      .benefits-grid,
+      .testimonials-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+
+      .form-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+
+      .field.full {
+        grid-column: 1 / -1;
+      }
+    }
+
+    @media (min-width: 900px) {
+      .nav-links {
+        display: flex;
+      }
+
+      .nav-toggle,
+      .mobile-menu {
+        display: none !important;
+      }
+
+      .hero {
+        padding: 78px 0 96px;
+      }
+
+      .hero-grid,
+      .about-grid,
+      .registration-wrap,
+      .footer-grid {
+        grid-template-columns: 1.08fr 0.92fr;
+      }
+
+      .highlights-grid,
+      .benefits-grid {
+        grid-template-columns: repeat(4, 1fr);
+      }
+
+      .gallery-grid {
+        grid-template-columns: repeat(3, 1fr);
+      }
+
+      .testimonials-grid {
+        grid-template-columns: repeat(3, 1fr);
+      }
+
+      .activities-timeline {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+
+    @media (min-width: 1200px) {
+      .hero-features {
+        grid-template-columns: repeat(3, 1fr);
+      }
+    }
+  </style>
+</head>
+<body>
+  <header class="header">
+    <div class="container">
+      <nav class="navbar">
+        <a href="#home" class="brand" aria-label="Hasvanth Photo Studio Home">
+          <strong>Hasvanth Photo Studio</strong>
+          <small>Creative Photo Frame Workshop</small>
+        </a>
+
+        <ul class="nav-links">
+          <li><a href="#about">About</a></li>
+          <li><a href="#highlights">Highlights</a></li>
+          <li><a href="#activities">Activities</a></li>
+          <li><a href="#gallery">Gallery</a></li>
+          <li><a href="#register">Register</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+
+        <button class="nav-toggle" id="navToggle" aria-label="Open navigation menu" aria-expanded="false">
+          <span></span>
+        </button>
+      </nav>
+
+      <div class="mobile-menu" id="mobileMenu">
+        <ul>
+          <li><a href="#about">About</a></li>
+          <li><a href="#highlights">Highlights</a></li>
+          <li><a href="#activities">Activities</a></li>
+          <li><a href="#gallery">Gallery</a></li>
+          <li><a href="#register">Register</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="container">
+        <div class="hero-grid">
+          <div class="hero-copy reveal">
+            <div class="tag">Creative Art Workshop | Handmade Photo Frames</div>
+            <h1>Creative <span>Photo Frame Making</span> Workshop</h1>
+            <p>
+              Learn, Create, and Preserve Memories with Handmade Photo Frames.
+              Join Hasvanth Photo Studio for a colorful, hands-on craft workshop
+              designed for students, beginners, hobbyists, and craft lovers.
+            </p>
+
+            <div class="btn-group">
+              <a href="#register" class="btn btn-primary">Register Now</a>
+              <a href="#contact" class="btn btn-secondary">Contact Us</a>
+              <a href="#about" class="btn btn-outline">About the Workshop</a>
+            </div>
+
+            <div class="hero-features">
+              <div class="feature-pill">
+                <i>🎨</i>
+                <div>
+                  <strong>Hands-on crafting</strong>
+                  <p>Practical workshop experience with guided making sessions.</p>
+                </div>
+              </div>
+              <div class="feature-pill">
+                <i>🖼️</i>
+                <div>
+                  <strong>Creative frame design</strong>
+                  <p>Learn decoration ideas, themes, textures, and layout concepts.</p>
+                </div>
+              </div>
+              <div class="feature-pill">
+                <i>💡</i>
+                <div>
+                  <strong>Beginner-friendly</strong>
+                  <p>Perfect for first-time learners and craft enthusiasts alike.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="hero-visual reveal">
+            <div class="hero-card">
+              <img
+                src="https://images.unsplash.com/photo-1513364776144-60967b0f800f?auto=format&fit=crop&w=1200&q=80"
+                alt="Creative handmade photo frames workshop table with colorful craft materials"
+              />
+              <div class="hero-badge">
+                <strong>All Materials Provided</strong>
+                <span>Create your own personalized handmade photo frame.</span>
+              </div>
+            </div>
+
+            <div class="floating-card">
+              <h4>Certificate Included</h4>
+              <p>Every participant receives a certificate of participation.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="about">
+      <div class="container">
+        <div class="about-grid">
+          <div class="about-card reveal">
+            <div class="section-title" style="text-align:left; margin:0 0 18px 0;">
+              <span>About the Workshop</span>
+              <h2>Craft beautiful memories with your own handmade frame</h2>
+              <p>
+                This photo frame workshop by Hasvanth Photo Studio combines creativity,
+                design, and hands-on craft learning in a warm and inspiring environment.
+              </p>
+            </div>
+
+            <div class="about-points">
+              <div>
+                <i>✨</i>
+                <div>
+                  <strong>Hands-on photo frame crafting experience</strong>
+                  <p>Learn by doing with step-by-step guidance and practical support throughout the session.</p>
+                </div>
+              </div>
+
+              <div>
+                <i>👩‍🎓</i>
+                <div>
+                  <strong>Suitable for all creative learners</strong>
+                  <p>Ideal for students, beginners, hobbyists, and anyone who enjoys arts and crafts.</p>
+                </div>
+              </div>
+
+              <div>
+                <i>🌈</i>
+                <div>
+                  <strong>Creative decoration and frame design techniques</strong>
+                  <p>Explore color themes, embellishments, textures, layouts, and finishing ideas.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="about-card reveal">
+            <img
+              src="https://images.unsplash.com/photo-1452860606245-08befc0ff44b?auto=format&fit=crop&w=1200&q=80"
+              alt="Craft supplies and decorative materials for handmade photo frame workshop"
+              style="border-radius: 18px; height: 100%; object-fit: cover; min-height: 420px;"
+            />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="highlights">
+      <div class="container">
+        <div class="section-title reveal">
+          <span>Workshop Highlights</span>
+          <h2>Everything you need for a fun and creative craft workshop</h2>
+          <p>
+            From guided learning to personalized creation, the workshop is designed
+            to be interactive, practical, and inspiring.
+          </p>
+        </div>
+
+        <div class="highlights-grid">
+          <article class="highlight-card reveal">
+            <i>👨‍🏫</i>
+            <h3>Expert Guidance</h3>
+            <p>Learn directly from Hasvanth Photo Studio with easy-to-follow support and practical tips.</p>
+          </article>
+
+          <article class="highlight-card reveal">
+            <i>🧰</i>
+            <h3>All Materials Provided</h3>
+            <p>Frames, decorative items, tools, and crafting essentials are included for every participant.</p>
+          </article>
+
+          <article class="highlight-card reveal">
+            <i>🎁</i>
+            <h3>Personalized Handmade Frame</h3>
+            <p>Take home a unique handmade photo frame designed and crafted by you.</p>
+          </article>
+
+          <article class="highlight-card reveal">
+            <i>🎓</i>
+            <h3>Certificate of Participation</h3>
+            <p>Celebrate your creative achievement with a workshop participation certificate.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="activities">
+      <div class="container">
+        <div class="section-title reveal">
+          <span>Workshop Activities</span>
+          <h2>A creative journey from concept to finished frame</h2>
+          <p>
+            Each activity is structured to help participants explore design,
+            practice techniques, and complete a memorable handmade piece.
+          </p>
+        </div>
+
+        <div class="activities-timeline">
+          <article class="activity-card reveal">
+            <div class="activity-icon">1</div>
+            <div>
+              <div class="activity-meta">
+                <span class="activity-step">Step 01</span>
+              </div>
+              <h3>Introduction to Photo Frame Design</h3>
+              <p>Understand the basics of photo frame styles, composition, structure, and creative inspiration.</p>
+            </div>
+          </article>
+
+          <article class="activity-card reveal">
+            <div class="activity-icon">2</div>
+            <div>
+              <div class="activity-meta">
+                <span class="activity-step">Step 02</span>
+              </div>
+              <h3>Creative Decoration Techniques</h3>
+              <p>Learn how to use textures, patterns, color combinations, beads, paper elements, and decorative accents.</p>
+            </div>
+          </article>
+
+          <article class="activity-card reveal">
+            <div class="activity-icon">3</div>
+            <div>
+              <div class="activity-meta">
+                <span class="activity-step">Step 03</span>
+              </div>
+              <h3>Theme Selection and Planning</h3>
+              <p>Choose a personal theme, plan the arrangement, and sketch ideas before starting your frame.</p>
+            </div>
+          </article>
+
+          <article class="activity-card reveal">
+            <div class="activity-icon">4</div>
+            <div>
+              <div class="activity-meta">
+                <span class="activity-step">Step 04</span>
+              </div>
+              <h3>Frame Crafting Session</h3>
+              <p>Build and decorate the frame with guidance while exploring your own artistic style and creativity.</p>
+            </div>
+          </article>
+
+          <article class="activity-card reveal">
+            <div class="activity-icon">5</div>
+            <div>
+              <div class="activity-meta">
+                <span class="activity-step">Step 05</span>
+              </div>
+              <h3>Finishing and Customization</h3>
+              <p>Refine the design, secure the elements, and add final touches for a polished handmade frame.</p>
+            </div>
+          </article>
+
+          <article class="activity-card reveal">
+            <div class="activity-icon">6</div>
+            <div>
+              <div class="activity-meta">
+                <span class="activity-step">Step 06</span>
+              </div>
+              <h3>Showcase and Feedback</h3>
+              <p>Present your completed work, receive encouraging feedback, and celebrate your creative effort.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="gallery">
+      <div class="container">
+        <div class="section-title reveal">
+          <span>Gallery</span>
+          <h2>Workshop moments and handmade frame inspiration</h2>
+          <p>
+            A modern gallery layout showcasing craft sessions, colorful materials,
+            and beautiful handmade photo frame ideas.
+          </p>
+        </div>
+
+        <div class="gallery-grid">
+          <article class="gallery-card reveal">
+            <img
+              src="https://images.unsplash.com/photo-1460661419201-fd4cecdf8a8b?auto=format&fit=crop&w=1200&q=80"
+              alt="Participants creating handmade photo frames in a craft workshop"
+            />
+            <div class="gallery-overlay">
+              <h3>Creative Workshop Session</h3>
+              <p>Interactive learning and hands-on frame making.</p>
+            </div>
+          </article>
+
+          <article class="gallery-card reveal">
+            <img
+              src="https://images.unsplash.com/photo-1517694712202-14dd9538aa97?auto=format&fit=crop&w=1200&q=80"
+              alt="Decorative handmade photo frame materials arranged on a table"
+            />
+            <div class="gallery-overlay">
+              <h3>Craft Materials & Tools</h3>
+              <p>Everything needed for a complete creative art workshop.</p>
+            </div>
+          </article>
+
+          <article class="gallery-card reveal">
+            <img
+              src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=1200&q=80"
+              alt="Colorful handmade photo frame example with decorative craft elements"
+            />
+            <div class="gallery-overlay">
+              <h3>Handmade Frame Example</h3>
+              <p>Beautiful personalized designs created by participants.</p>
+            </div>
+          </article>
+
+          <article class="gallery-card reveal">
+            <img
+              src="https://images.unsplash.com/photo-1455390582262-044cdead277a?auto=format&fit=crop&w=1200&q=80"
+              alt="Creative planning and sketching for photo frame workshop themes"
+            />
+            <div class="gallery-overlay">
+              <h3>Theme Planning</h3>
+              <p>Turning ideas into artistic frame concepts.</p>
+            </div>
+          </article>
+
+          <article class="gallery-card reveal">
+            <img
+              src="https://images.unsplash.com/photo-1517048676732-d65bc937f952?auto=format&fit=crop&w=1200&q=80"
+              alt="Students and hobbyists enjoying a fun craft workshop together"
+            />
+            <div class="gallery-overlay">
+              <h3>Fun Learning Environment</h3>
+              <p>Perfect for students, beginners, and craft lovers.</p>
+            </div>
+          </article>
+
+          <article class="gallery-card reveal">
+            <img
+              src="https://images.unsplash.com/photo-1511988617509-a57c8a288659?auto=format&fit=crop&w=1200&q=80"
+              alt="Finished customized handmade photo frames displayed neatly"
+            />
+            <div class="gallery-overlay">
+              <h3>Finished Frame Showcase</h3>
+              <p>Memorable keepsakes with personal creative touches.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="section-title reveal">
+          <span>Benefits</span>
+          <h2>More than a workshop - a practical and creative experience</h2>
+          <p>
+            Participants gain useful artistic skills while enjoying a memorable
+            and relaxing hands-on activity.
+          </p>
+        </div>
+
+        <div class="benefits-grid">
+          <article class="benefit-card reveal">
+            <i>🧠</i>
+            <h3>Boost Creativity</h3>
+            <p>Strengthen imagination, artistic expression, and personal design confidence.</p>
+          </article>
+
+          <article class="benefit-card reveal">
+            <i>🛠️</i>
+            <h3>Practical Crafting Skills</h3>
+            <p>Learn useful handmade techniques that can be applied to future craft projects.</p>
+          </article>
+
+          <article class="benefit-card reveal">
+            <i>❤️</i>
+            <h3>Memorable Keepsakes</h3>
+            <p>Create a personalized frame that preserves special moments in a meaningful way.</p>
+          </article>
+
+          <article class="benefit-card reveal">
+            <i>🎯</i>
+            <h3>Better Focus & Motor Skills</h3>
+            <p>Improve concentration, patience, coordination, and fine motor control through crafting.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="register">
+      <div class="container">
+        <div class="section-title reveal">
+          <span>Registration</span>
+          <h2>Reserve your spot in the Photo Frame Workshop</h2>
+          <p>
+            Fill in your details to register for the handmade photo frames craft workshop.
+          </p>
+        </div>
+
+        <div class="registration-wrap">
+          <div class="form-card reveal">
+            <h3>Workshop Registration Form</h3>
+            <p>Complete the form below and our team will contact you to confirm your registration.</p>
+
+            <form id="registrationForm" novalidate>
+              <div class="form-grid">
+                <div class="field">
+                  <label for="fullName">Full Name</label>
+                  <input type="text" id="fullName" name="fullName" placeholder="Enter your full name" required />
+                </div>
+
+                <div class="field">
+                  <label for="phoneNumber">Phone Number</label>
+                  <input type="tel" id="phoneNumber" name="phoneNumber" placeholder="Enter your phone number" required />
+                </div>
+
+                <div class="field">
+                  <label for="emailAddress">Email Address</label>
+                  <input type="email" id="emailAddress" name="emailAddress" placeholder="Enter your email address" required />
+                </div>
+
+                <div class="field">
+                  <label for="age">Age</label>
+                  <input type="number" id="age" name="age" placeholder="Enter your age" min="5" max="100" required />
+                </div>
+
+                <div class="field full">
+                  <label for="workshopDate">Workshop Date</label>
+                  <select id="workshopDate" name="workshopDate" required>
+                    <option value="">Select a workshop date</option>
+                    <option>Saturday - 10:00 AM</option>
+                    <option>Sunday - 11:00 AM</option>
+                    <option>Next Weekend Special Batch</option>
+                    <option>Custom Group Booking</option>
+                  </select>
+                </div>
+
+                <div class="field full">
+                  <button type="submit" class="btn btn-primary" style="width:100%;">Submit</button>
+                </div>
+              </div>
+
+              <div class="success-message" id="successMessage">
+                Registration submitted successfully. Hasvanth Photo Studio will contact you soon.
+              </div>
+
+              <p class="form-note">
+                For quick registration assistance, call <strong>8903856901</strong>.
+              </p>
+            </form>
+          </div>
+
+          <div class="side-panel">
+            <div class="contact-card reveal">
+              <h3>Contact Details</h3>
+              <p>Reach out for workshop bookings, batch details, and group registrations.</p>
+
+              <ul class="contact-list">
+                <li>
+                  <span>🏢</span>
+                  <div>
+                    <strong>Hasvanth Photo Studio</strong>
+                    Creative Photo Frame Making Workshop
+                  </div>
+                </li>
+                <li>
+                  <span>📞</span>
+                  <div>
+                    <strong>Phone</strong>
+                    <a href="tel:8903856901">8903856901</a>
+                  </div>
+                </li>
+                <li>
+                  <span>🎨</span>
+                  <div>
+                    <strong>Workshop Type</strong>
+                    Photo Frame Workshop | Craft Workshop | Creative Art Workshop
+                  </div>
+                </li>
+              </ul>
+            </div>
+
+            <div class="contact-card reveal">
+              <h3>Why join this workshop?</h3>
+              <p>
+                A warm, colorful, and inspiring environment where you can learn new
+                craft skills, explore creativity, and take home a beautiful handmade frame.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="section-title reveal">
+          <span>Testimonials</span>
+          <h2>What participants say</h2>
+          <p>
+            Sample workshop feedback showing the fun, creativity, and learning
+            experience participants enjoy.
+          </p>
+        </div>
+
+        <div class="testimonials-grid">
+          <article class="testimonial-card reveal">
+            <div class="stars">★★★★★</div>
+            <h3>Very creative and enjoyable</h3>
+            <p>
+              I loved the hands-on learning experience. The decoration techniques were easy to understand,
+              and I made a beautiful handmade photo frame to take home.
+            </p>
+            <div class="reviewer">
+              <div class="reviewer-avatar">A</div>
+              <div>
+                <strong>Anitha</strong>
+                <p>Student Participant</p>
+              </div>
+            </div>
+          </article>
+
+          <article class="testimonial-card reveal">
+            <div class="stars">★★★★★</div>
+            <h3>Perfect for beginners</h3>
+            <p>
+              This craft workshop was very friendly and well guided. All materials were provided,
+              and the session was fun from start to finish.
+            </p>
+            <div class="reviewer">
+              <div class="reviewer-avatar">R</div>
+              <div>
+                <strong>Rahul</strong>
+                <p>Beginner Crafter</p>
+              </div>
+            </div>
+          </article>
+
+          <article class="testimonial-card reveal">
+            <div class="stars">★★★★★</div>
+            <h3>Great creative art workshop</h3>
+            <p>
+              I joined with my friends and had a wonderful time. The workshop helped improve focus,
+              creativity, and confidence in making handmade crafts.
+            </p>
+            <div class="reviewer">
+              <div class="reviewer-avatar">S</div>
+              <div>
+                <strong>Sneha</strong>
+                <p>Hobbyist & Craft Lover</p>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="contact">
+      <div class="container">
+        <div class="section-title reveal">
+          <span>Contact</span>
+          <h2>Connect with Hasvanth Photo Studio</h2>
+          <p>
+            Enroll in the workshop, ask about upcoming batches, or contact us for more details.
+          </p>
+        </div>
+
+        <div class="contact-card reveal" style="max-width: 820px; margin: 0 auto;">
+          <h3>Hasvanth Photo Studio</h3>
+          <p>
+            Join our modern and interactive Photo Frame Workshop to learn handmade
+            photo frame crafting in a creative and enjoyable setting.
+          </p>
+          <ul class="contact-list">
+            <li>
+              <span>📞</span>
+              <div>
+                <strong>Phone</strong>
+                <a href="tel:8903856901">8903856901</a>
+              </div>
+            </li>
+            <li>
+              <span>🖼️</span>
+              <div>
+                <strong>Specialization</strong>
+                Photo Frame Workshop, Handmade Photo Frames, Craft Workshop
+              </div>
+            </li>
+            <li>
+              <span>🎯</span>
+              <div>
+                <strong>Audience</strong>
+                Students, beginners, hobbyists, and craft lovers
+              </div>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <h3>Hasvanth Photo Studio</h3>
+          <p>
+            Creative Photo Frame Making Workshop focused on handmade photo frames,
+            craft skills, and memorable artistic experiences.
+          </p>
+          <div class="social-row">
+            <a href="#" class="social-link" aria-label="Facebook">f</a>
+            <a href="#" class="social-link" aria-label="Instagram">◎</a>
+            <a href="#" class="social-link" aria-label="YouTube">▶</a>
+            <a href="#" class="social-link" aria-label="WhatsApp">✆</a>
+          </div>
+        </div>
+
+        <div>
+          <h4>About</h4>
+          <ul class="footer-links">
+            <li><a href="#about">About the Workshop</a></li>
+            <li><a href="#highlights">Workshop Highlights</a></li>
+            <li><a href="#activities">Workshop Activities</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4>Workshop Details</h4>
+          <ul class="footer-links">
+            <li><a href="#gallery">Gallery</a></li>
+            <li><a href="#register">Registration</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4>Contact</h4>
+          <ul class="footer-links">
+            <li><a href="tel:8903856901">Phone: 8903856901</a></li>
+            <li><a href="#register">Register for Workshop</a></li>
+            <li><a href="#home">Back to Top</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; 2026 Hasvanth Photo Studio. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    const navToggle = document.getElementById("navToggle");
+    const mobileMenu = document.getElementById("mobileMenu");
+
+    navToggle.addEventListener("click", () => {
+      const isOpen = mobileMenu.classList.toggle("open");
+      navToggle.setAttribute("aria-expanded", isOpen ? "true" : "false");
+    });
+
+    document.querySelectorAll(".mobile-menu a").forEach((link) => {
+      link.addEventListener("click", () => {
+        mobileMenu.classList.remove("open");
+        navToggle.setAttribute("aria-expanded", "false");
+      });
+    });
+
+    const revealItems = document.querySelectorAll(".reveal");
+
+    const revealObserver = new IntersectionObserver(
+      (entries) => {
+        entries.forEach((entry) => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add("visible");
+            revealObserver.unobserve(entry.target);
+          }
+        });
+      },
+      { threshold: 0.12 }
+    );
+
+    revealItems.forEach((item) => revealObserver.observe(item));
+
+    const registrationForm = document.getElementById("registrationForm");
+    const successMessage = document.getElementById("successMessage");
+
+    registrationForm.addEventListener("submit", (event) => {
+      event.preventDefault();
+
+      const fullName = document.getElementById("fullName").value.trim();
+      const phoneNumber = document.getElementById("phoneNumber").value.trim();
+      const emailAddress = document.getElementById("emailAddress").value.trim();
+      const age = document.getElementById("age").value.trim();
+      const workshopDate = document.getElementById("workshopDate").value.trim();
+
+      const phoneValid = /^[0-9]{10}$/.test(phoneNumber);
+      const emailValid = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(emailAddress);
+
+      if (!fullName || !phoneValid || !emailValid || !age || !workshopDate) {
+        alert("Please fill all fields correctly. Enter a valid 10-digit phone number and email address.");
+        return;
+      }
+
+      successMessage.style.display = "block";
+      registrationForm.reset();
+
+      setTimeout(() => {
+        successMessage.style.display = "none";
+      }, 5000);
+    });
+  </script>
+</body>
+</html>
+``
